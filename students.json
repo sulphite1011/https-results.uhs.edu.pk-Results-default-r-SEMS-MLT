@@ -1,0 +1,1328 @@
+[
+  {
+    "rollNumber": "01",
+    "name": "Hamad Khadim",
+    "persnonalInfo": {
+      "Roll No.": 786,
+      "Registration No.": "2023-DGMC-0123-UHS",
+      "Student Name": "Hamad Khadim",
+      "Father Name": "Khadim Hussain",
+      "College / Institute": "D.G. Khan Medical College, Dera Ghazi Khan",
+      "Grand Total / Overall %": 79.98,
+    "Result": "Promoted"
+  },
+  "table2head": {
+      "table2head-1": "Sr. No.",
+      "table2head-2": "Subjects",
+      "table2head-3": "Credit Hours",
+      "table2head-4": "Marks Obtained",
+      "table2head-5": "GPA",
+      "table2head-6": "Letter Grade"
+    },
+    "subject1": {
+      "s1-1": "1",
+      "s1-2": "GEE: Entrepreneurship",
+      "s1-3": "2.0",
+      "s1-4": "83.0",
+      "s1-5": "3.3",
+      "s1-6": "B+"
+    },
+    "subject2": {
+      "s2-1": "2",
+      "s2-2": "GECCM: Civics and Community Engagement",
+      "s2-3": "2.0",
+      "s2-4": "85.0",
+      "s2-5": "3.5",
+      "s2-6": "A-"
+    },
+    "subject3": {
+      "s3-1": "3",
+      "s3-2": "GEICT: Applications of Information and Communication Technologies",
+      "s3-3": "3.0",
+      "s3-4": "87.0",
+      "s3-5": "3.7",
+      "s3-6": "A-"
+    },
+    "subject4": {
+      "s4-1": "4",
+      "s4-2": "GPA: Gen Pathology",
+      "s4-3": "3.0",
+      "s4-4": "81.0",
+      "s4-5": "3.0",
+      "s4-6": "B+"
+    },
+    "subject5": {
+      "s5-1": "5",
+      "s5-2": "HP-I: Histopathology -I",
+      "s5-3": "4.0",
+      "s5-4": "89.0",
+      "s5-5": "3.7",
+      "s5-6": "A-"
+    },
+    "subject6": {
+      "s6-1": "6",
+      "s6-2": "HM-I: Hematology-I",
+      "s6-3": "4.0",
+      "s6-4": "91.0",
+      "s6-5": "4.0",
+      "s6-6": "A"
+    },
+    "subject7": {
+      "s7-1": "7",
+      "s7-2": "EPC-1: English Proficiency 1",
+      "s7-3": "2.0",
+      "s7-4": "84.0",
+      "s7-5": "3.3",
+      "s7-6": "B+"
+    },
+    "subject8": {
+      "s8-1": "8",
+      "s8-2": "PERL-III: PERL-III",
+      "s8-3": "1.0",
+      "s8-4": "86.0",
+      "s8-5": "3.5",
+      "s8-6": "A-"
+    },
+    "marks_over": {
+      "overall-creditHour": "20.0",
+      "overall-marksObtained": "",
+      "overall-gpa": "",
+      "overall-letterGrade": "A-"
+    },
+    "subject_reAppear": "",
+    "marks_remarks": "Promoted to the Next Semester subject to the condition of attaining a minimum CGPA of 2.00 by the end of the degree program for the award of the degree."
+  },
+
+
+
+{
+    "rollNumber": "1",
+    "name": "Muhammad Usman Niaz",
+    "persnonalInfo": {
+      "Roll No.": 101,
+      "Registration No.": "2023-DGMC-0134-UHS",
+      "Student Name": "Muhammad Usman Niaz",
+      "Father Name": "Niaz Muhammad",
+      "College / Institute": "D.G. Khan Medical College, Dera Ghazi Khan",
+      "Grand Total / Overall %": 81.50,
+      "Result": "Promoted"
+    },
+    "table2head": {
+      "table2head-1": "Sr. No.",
+      "table2head-2": "Subjects",
+      "table2head-3": "Credit Hours",
+      "table2head-4": "Marks Obtained",
+      "table2head-5": "GPA",
+      "table2head-6": "Letter Grade"
+    },
+    "subject1": {
+      "s1-1": "1",
+      "s1-2": "GEE: Entrepreneurship",
+      "s1-3": "2.0",
+      "s1-4": "82.0",
+      "s1-5": "3.3",
+      "s1-6": "B+"
+    },
+    "subject2": {
+      "s2-1": "2",
+      "s2-2": "GECCM: Civics and Community Engagement",
+      "s2-3": "2.0",
+      "s2-4": "85.0",
+      "s2-5": "3.5",
+      "s2-6": "A-"
+    },
+    "subject3": {
+      "s3-1": "3",
+      "s3-2": "GEICT: Applications of Information and Communication Technologies",
+      "s3-3": "3.0",
+      "s3-4": "88.0",
+      "s3-5": "3.7",
+      "s3-6": "A-"
+    },
+    "subject4": {
+      "s4-1": "4",
+      "s4-2": "GPA: Gen Pathology",
+      "s4-3": "3.0",
+      "s4-4": "80.0",
+      "s4-5": "3.0",
+      "s4-6": "B+"
+    },
+    "subject5": {
+      "s5-1": "5",
+      "s5-2": "HP-I: Histopathology -I",
+      "s5-3": "4.0",
+      "s5-4": "90.0",
+      "s5-5": "4.0",
+      "s5-6": "A"
+    },
+    "subject6": {
+      "s6-1": "6",
+      "s6-2": "HM-I: Hematology-I",
+      "s6-3": "4.0",
+      "s6-4": "86.0",
+      "s6-5": "3.5",
+      "s6-6": "A-"
+    },
+    "subject7": {
+      "s7-1": "7",
+      "s7-2": "EPC-1: English Proficiency 1",
+      "s7-3": "2.0",
+      "s7-4": "84.0",
+      "s7-5": "3.3",
+      "s7-6": "B+"
+    },
+    "subject8": {
+      "s8-1": "8",
+      "s8-2": "PERL-III: PERL-III",
+      "s8-3": "1.0",
+      "s8-4": "89.0",
+      "s8-5": "3.7",
+      "s8-6": "A-"
+    },
+    "marks_over": {
+      "overall-creditHour": "20.0",
+      "overall-marksObtained": "",
+      "overall-gpa": "",
+      "overall-letterGrade": "A-"
+    },
+    "subject_reAppear": "",
+    "marks_remarks": "Promoted by Hamad Khadim to the Next Semester subject to the condition of attaining a minimum CGPA of 2.00 by the end of the degree program for the award of the degree."
+  },
+
+
+  {
+    "rollNumber": "2",
+    "name": "Bushra Zafar",
+    "persnonalInfo": {
+      "Roll No.": 102,
+      "Registration No.": "2023-DGMC-0126-UHS",
+      "Student Name": "Bushra Zafar",
+      "Father Name": "Zafar Iqbal",
+      "College / Institute": "D.G. Khan Medical College, Dera Ghazi Khan",
+      "Grand Total / Overall %": 89.75,
+      "Result": "Promoted"
+    },
+    "table2head": {
+      "table2head-1": "Sr. No.",
+      "table2head-2": "Subjects",
+      "table2head-3": "Credit Hours",
+      "table2head-4": "Marks Obtained",
+      "table2head-5": "GPA",
+      "table2head-6": "Letter Grade"
+    },
+    "subject1": {
+      "s1-1": "1",
+      "s1-2": "GEE: Entrepreneurship",
+      "s1-3": "2.0",
+      "s1-4": "89.0",
+      "s1-5": "3.7",
+      "s1-6": "A-"
+    },
+    "subject2": {
+      "s2-1": "2",
+      "s2-2": "GECCM: Civics and Community Engagement",
+      "s2-3": "2.0",
+      "s2-4": "88.0",
+      "s2-5": "3.3",
+      "s2-6": "A-"
+    },
+    "subject3": {
+      "s3-1": "3",
+      "s3-2": "GEICT: Applications of Information and Communication Technologies",
+      "s3-3": "3.0",
+      "s3-4": "94.0",
+      "s3-5": "4.0",
+      "s3-6": "A"
+    },
+    "subject4": {
+      "s4-1": "4",
+      "s4-2": "GPA: Gen Pathology",
+      "s4-3": "3.0",
+      "s4-4": "84.0",
+      "s4-5": "2.7",
+      "s4-6": "B+"
+    },
+    "subject5": {
+      "s5-1": "5",
+      "s5-2": "HP-I: Histopathology -I",
+      "s5-3": "4.0",
+      "s5-4": "88.0",
+      "s5-5": "3.7",
+      "s5-6": "A-"
+    },
+    "subject6": {
+      "s6-1": "6",
+      "s6-2": "HM-I: Hematology-I",
+      "s6-3": "4.0",
+      "s6-4": "92.0",
+      "s6-5": "4.0",
+      "s6-6": "A"
+    },
+    "subject7": {
+      "s7-1": "7",
+      "s7-2": "EPC-1: English Proficiency 1",
+      "s7-3": "2.0",
+      "s7-4": "93.0",
+      "s7-5": "3.5",
+      "s7-6": "A"
+    },
+    "subject8": {
+      "s8-1": "8",
+      "s8-2": "PERL-III: PERL-III",
+      "s8-3": "1.0",
+      "s8-4": "91.0",
+      "s8-5": "3.3",
+      "s8-6": "A"
+    },
+    "marks_over": {
+      "overall-creditHour": "20.0",
+      "overall-marksObtained": "",
+      "overall-gpa": "",
+      "overall-letterGrade": "A-"
+    },
+    "subject_reAppear": "",
+    "marks_remarks": "Promoted by Hamad Khadim to the Next Semester subject to the condition of attaining a minimum CGPA of 2.00 by the end of the degree program for the award of the degree."
+  },
+  {
+    "rollNumber": "3",
+    "name": "Eiman Zara",
+    "persnonalInfo": {
+      "Roll No.": 103,
+      "Registration No.": "2023-DGMC-0127-UHS",
+      "Student Name": "Eiman Zara",
+      "Father Name": "Rana Abdul Aziz Khan",
+      "College / Institute": "D.G. Khan Medical College, Dera Ghazi Khan",
+      "Grand Total / Overall %": 85.20,
+      "Result": "Promoted"
+    },
+    "table2head": {
+      "table2head-1": "Sr. No.",
+      "table2head-2": "Subjects",
+      "table2head-3": "Credit Hours",
+      "table2head-4": "Marks Obtained",
+      "table2head-5": "GPA",
+      "table2head-6": "Letter Grade"
+    },
+    "subject1": {
+      "s1-1": "1",
+      "s1-2": "GEE: Entrepreneurship",
+      "s1-3": "2.0",
+      "s1-4": "89.0",
+      "s1-5": "3.7",
+      "s1-6": "A-"
+    },
+    "subject2": {
+      "s2-1": "2",
+      "s2-2": "GECCM: Civics and Community Engagement",
+      "s2-3": "2.0",
+      "s2-4": "91.0",
+      "s2-5": "4.0",
+      "s2-6": "A"
+    },
+    "subject3": {
+      "s3-1": "3",
+      "s3-2": "GEICT: Applications of Information and Communication Technologies",
+      "s3-3": "3.0",
+      "s3-4": "85.0",
+      "s3-5": "3.5",
+      "s3-6": "A-"
+    },
+    "subject4": {
+      "s4-1": "4",
+      "s4-2": "GPA: Gen Pathology",
+      "s4-3": "3.0",
+      "s4-4": "82.0",
+      "s4-5": "3.3",
+      "s4-6": "B+"
+    },
+    "subject5": {
+      "s5-1": "5",
+      "s5-2": "HP-I: Histopathology -I",
+      "s5-3": "4.0",
+      "s5-4": "93.0",
+      "s5-5": "4.0",
+      "s5-6": "A"
+    },
+    "subject6": {
+      "s6-1": "6",
+      "s6-2": "HM-I: Hematology-I",
+      "s6-3": "4.0",
+      "s6-4": "90.0",
+      "s6-5": "4.0",
+      "s6-6": "A"
+    },
+    "subject7": {
+      "s7-1": "7",
+      "s7-2": "EPC-1: English Proficiency 1",
+      "s7-3": "2.0",
+      "s7-4": "87.0",
+      "s7-5": "3.7",
+      "s7-6": "A-"
+    },
+    "subject8": {
+      "s8-1": "8",
+      "s8-2": "PERL-III: PERL-III",
+      "s8-3": "1.0",
+      "s8-4": "88.0",
+      "s8-5": "3.7",
+      "s8-6": "A-"
+    },
+    "marks_over": {
+      "overall-creditHour": "20.0",
+      "overall-marksObtained": "",
+      "overall-gpa": "",
+      "overall-letterGrade": "A"
+    },
+    "subject_reAppear": "",
+    "marks_remarks": "Promoted by Hamad Khadim to the Next Semester subject to the condition of attaining a minimum CGPA of 2.00 by the end of the degree program for the award of the degree."
+  },
+
+
+  {
+    "rollNumber": "4",
+    "name": "Muhammad Ahsan",
+    "persnonalInfo": {
+      "Roll No.": 104,
+      "Registration No.": "2023-DGMC-0124-UHS",
+      "Student Name": "Muhammad Ahsan",
+      "Father Name": "Ijaz Hussain",
+      "College / Institute": "D.G. Khan Medical College, Dera Ghazi Khan",
+      "Grand Total / Overall %": 79.80,
+      "Result": "Promoted"
+    },
+    "table2head": {
+      "table2head-1": "Sr. No.",
+      "table2head-2": "Subjects",
+      "table2head-3": "Credit Hours",
+      "table2head-4": "Marks Obtained",
+      "table2head-5": "GPA",
+      "table2head-6": "Letter Grade"
+    },
+    "subject1": {
+      "s1-1": "1",
+      "s1-2": "GEE: Entrepreneurship",
+      "s1-3": "2.0",
+      "s1-4": "81.0",
+      "s1-5": "3.0",
+      "s1-6": "B+"
+    },
+    "subject2": {
+      "s2-1": "2",
+      "s2-2": "GECCM: Civics and Community Engagement",
+      "s2-3": "2.0",
+      "s2-4": "83.0",
+      "s2-5": "3.3",
+      "s2-6": "B+"
+    },
+    "subject3": {
+      "s3-1": "3",
+      "s3-2": "GEICT: Applications of Information and Communication Technologies",
+      "s3-3": "3.0",
+      "s3-4": "86.0",
+      "s3-5": "3.5",
+      "s3-6": "A-"
+    },
+    "subject4": {
+      "s4-1": "4",
+      "s4-2": "GPA: Gen Pathology",
+      "s4-3": "3.0",
+      "s4-4": "78.0",
+      "s4-5": "2.7",
+      "s4-6": "B"
+    },
+    "subject5": {
+      "s5-1": "5",
+      "s5-2": "HP-I: Histopathology -I",
+      "s5-3": "4.0",
+      "s5-4": "85.0",
+      "s5-5": "3.5",
+      "s5-6": "A-"
+    },
+    "subject6": {
+      "s6-1": "6",
+      "s6-2": "HM-I: Hematology-I",
+      "s6-3": "4.0",
+      "s6-4": "87.0",
+      "s6-5": "3.7",
+      "s6-6": "A-"
+    },
+    "subject7": {
+      "s7-1": "7",
+      "s7-2": "EPC-1: English Proficiency 1",
+      "s7-3": "2.0",
+      "s7-4": "82.0",
+      "s7-5": "3.3",
+      "s7-6": "B+"
+    },
+    "subject8": {
+      "s8-1": "8",
+      "s8-2": "PERL-III: PERL-III",
+      "s8-3": "1.0",
+      "s8-4": "84.0",
+      "s8-5": "3.3",
+      "s8-6": "B+"
+    },
+    "marks_over": {
+      "overall-creditHour": "20.0",
+      "overall-marksObtained": "",
+      "overall-gpa": "",
+      "overall-letterGrade": "B+"
+    },
+    "subject_reAppear": "",
+    "marks_remarks": "Promoted by Hamad Khadim to the Next Semester subject to the condition of attaining a minimum CGPA of 2.00 by the end of the degree program for the award of the degree."
+  },
+
+
+  {
+    "rollNumber": "5",
+    "name": "Sana Ameer",
+    "persnonalInfo": {
+      "Roll No.": 105,
+      "Registration No.": "2023-DGMC-0133-UHS",
+      "Student Name": "Sana Ameer",
+      "Father Name": "Mashkoor Abbas",
+      "College / Institute": "D.G. Khan Medical College, Dera Ghazi Khan",
+      "Grand Total / Overall %": 87.40,
+      "Result": "Promoted"
+    },
+    "table2head": {
+      "table2head-1": "Sr. No.",
+      "table2head-2": "Subjects",
+      "table2head-3": "Credit Hours",
+      "table2head-4": "Marks Obtained",
+      "table2head-5": "GPA",
+      "table2head-6": "Letter Grade"
+    },
+    "subject1": {
+      "s1-1": "1",
+      "s1-2": "GEE: Entrepreneurship",
+      "s1-3": "2.0",
+      "s1-4": "90.0",
+      "s1-5": "4.0",
+      "s1-6": "A"
+    },
+    "subject2": {
+      "s2-1": "2",
+      "s2-2": "GECCM: Civics and Community Engagement",
+      "s2-3": "2.0",
+      "s2-4": "88.0",
+      "s2-5": "3.7",
+      "s2-6": "A-"
+    },
+    "subject3": {
+      "s3-1": "3",
+      "s3-2": "GEICT: Applications of Information and Communication Technologies",
+      "s3-3": "3.0",
+      "s3-4": "92.0",
+      "s3-5": "4.0",
+      "s3-6": "A"
+    },
+    "subject4": {
+      "s4-1": "4",
+      "s4-2": "GPA: Gen Pathology",
+      "s4-3": "3.0",
+      "s4-4": "85.0",
+      "s4-5": "3.5",
+      "s4-6": "A-"
+    },
+    "subject5": {
+      "s5-1": "5",
+      "s5-2": "HP-I: Histopathology -I",
+      "s5-3": "4.0",
+      "s5-4": "94.0",
+      "s5-5": "4.0",
+      "s5-6": "A"
+    },
+    "subject6": {
+      "s6-1": "6",
+      "s6-2": "HM-I: Hematology-I",
+      "s6-3": "4.0",
+      "s6-4": "91.0",
+      "s6-5": "4.0",
+      "s6-6": "A"
+    },
+    "subject7": {
+      "s7-1": "7",
+      "s7-2": "EPC-1: English Proficiency 1",
+      "s7-3": "2.0",
+      "s7-4": "89.0",
+      "s7-5": "3.7",
+      "s7-6": "A-"
+    },
+    "subject8": {
+      "s8-1": "8",
+      "s8-2": "PERL-III: PERL-III",
+      "s8-3": "1.0",
+      "s8-4": "90.0",
+      "s8-5": "4.0",
+      "s8-6": "A"
+    },
+    "marks_over": {
+      "overall-creditHour": "20.0",
+      "overall-marksObtained": "",
+      "overall-gpa": "",
+      "overall-letterGrade": "A"
+    },
+    "subject_reAppear": "",
+    "marks_remarks": "Promoted by Hamad Khadim to the Next Semester subject to the condition of attaining a minimum CGPA of 2.00 by the end of the degree program for the award of the degree."
+  },
+
+
+
+{
+    "rollNumber": "6",
+    "name": "Muhammad Faizan Ishaq",
+    "persnonalInfo": {
+      "Roll No.": 106,
+      "Registration No.": "2023-DGMC-0118-UHS",
+      "Student Name": "Muhammad Faizan Ishaq",
+      "Father Name": "Muhammad Ishaq",
+      "College / Institute": "D.G. Khan Medical College, Dera Ghazi Khan",
+      "Grand Total / Overall %": 86.60,
+      "Result": "Promoted"
+    },
+    "table2head": {
+      "table2head-1": "Sr. No.",
+      "table2head-2": "Subjects",
+      "table2head-3": "Credit Hours",
+      "table2head-4": "Marks Obtained",
+      "table2head-5": "GPA",
+      "table2head-6": "Letter Grade"
+    },
+    "subject1": {
+      "s1-1": "1",
+      "s1-2": "GEE: Entrepreneurship",
+      "s1-3": "2.0",
+      "s1-4": "87.0",
+      "s1-5": "3.3",
+      "s1-6": "A-"
+    },
+    "subject2": {
+      "s2-1": "2",
+      "s2-2": "GECCM: Civics and Community Engagement",
+      "s2-3": "2.0",
+      "s2-4": "88.0",
+      "s2-5": "3.5",
+      "s2-6": "A-"
+    },
+    "subject3": {
+      "s3-1": "3",
+      "s3-2": "GEICT: Applications of Information and Communication Technologies",
+      "s3-3": "3.0",
+      "s3-4": "89.0",
+      "s3-5": "3.7",
+      "s3-6": "A-"
+    },
+    "subject4": {
+      "s4-1": "4",
+      "s4-2": "GPA: Gen Pathology",
+      "s4-3": "3.0",
+      "s4-4": "84.0",
+      "s4-5": "3.0",
+      "s4-6": "B+"
+    },
+    "subject5": {
+      "s5-1": "5",
+      "s5-2": "HP-I: Histopathology -I",
+      "s5-3": "4.0",
+      "s5-4": "89.0",
+      "s5-5": "3.7",
+      "s5-6": "A-"
+    },
+    "subject6": {
+      "s6-1": "6",
+      "s6-2": "HM-I: Hematology-I",
+      "s6-3": "4.0",
+      "s6-4": "94.0",
+      "s6-5": "4.0",
+      "s6-6": "A"
+    },
+    "subject7": {
+      "s7-1": "7",
+      "s7-2": "EPC-1: English Proficiency 1",
+      "s7-3": "2.0",
+      "s7-4": "84.0",
+      "s7-5": "3.3",
+      "s7-6": "B+"
+    },
+    "subject8": {
+      "s8-1": "8",
+      "s8-2": "PERL-III: PERL-III",
+      "s8-3": "1.0",
+      "s8-4": "91.0",
+      "s8-5": "3.5",
+      "s8-6": "A"
+    },
+    "marks_over": {
+      "overall-creditHour": "20.0",
+      "overall-marksObtained": "",
+      "overall-gpa": "",
+      "overall-letterGrade": "A-"
+    },
+    "subject_reAppear": "",
+    "marks_remarks": "Promoted by Hamad Khadim to the Next Semester subject to the condition of attaining a minimum CGPA of 2.00 by the end of the degree program for the award of the degree."
+  },
+   {
+  "rollNumber": "7",
+  "name": "Asma Iram",
+  "persnonalInfo": {
+    "Roll No.": 107,
+    "Registration No.": "2023-DGMC-0129-UHS",
+    "Student Name": "Asma Iram",
+    "Father Name": "Muhammad Tariq",
+    "College / Institute": "D.G. Khan Medical College, Dera Ghazi Khan",
+    "Grand Total / Overall %": 98.79,
+    "Result": "Promoted"
+  },
+  "table2head": {
+    "table2head-1": "Sr. No.",
+    "table2head-2": "Subjects",
+    "table2head-3": "Credit Hours",
+    "table2head-4": "Marks Obtained",
+    "table2head-5": "GPA",
+    "table2head-6": "Letter Grade"
+  },
+  "subject1": {
+    "s1-1": "1",
+    "s1-2": "GEE: Entrepreneurship",
+    "s1-3": "2.0",
+    "s1-4": "99.0",
+    "s1-5": "4.0",
+    "s1-6": "A+"
+  },
+  "subject2": {
+    "s2-1": "2",
+    "s2-2": "GECCM: Civics and Community Engagement",
+    "s2-3": "2.0",
+    "s2-4": "99.0",
+    "s2-5": "4.0",
+    "s2-6": "A+"
+  },
+  "subject3": {
+    "s3-1": "3",
+    "s3-2": "GEICT: Applications of Information and Communication Technologies",
+    "s3-3": "3.0",
+    "s3-4": "99.0",
+    "s3-5": "4.0",
+    "s3-6": "A+"
+  },
+  "subject4": {
+    "s4-1": "4",
+    "s4-2": "GPA: Gen Pathology",
+    "s4-3": "3.0",
+    "s4-4": "99.0",
+    "s4-5": "4.0",
+    "s4-6": "A+"
+  },
+  "subject5": {
+    "s5-1": "5",
+    "s5-2": "HP-I: Histopathology -I",
+    "s5-3": "4.0",
+    "s5-4": "99.0",
+    "s5-5": "4.0",
+    "s5-6": "A+"
+  },
+  "subject6": {
+    "s6-1": "6",
+    "s6-2": "HM-I: Hematology-I",
+    "s6-3": "4.0",
+    "s6-4": "99.0",
+    "s6-5": "4.0",
+    "s6-6": "A+"
+  },
+  "subject7": {
+    "s7-1": "7",
+    "s7-2": "EPC-1: English Proficiency 1",
+    "s7-3": "2.0",
+    "s7-4": "99.0",
+    "s7-5": "4.0",
+    "s7-6": "A+"
+  },
+  "subject8": {
+    "s8-1": "8",
+    "s8-2": "PERL-III: PERL-III",
+    "s8-3": "1.0",
+    "s8-4": "96.69",
+    "s8-5": "4.0",
+    "s8-6": "A+"
+  },
+  "marks_over": {
+    "overall-creditHour": "21.0",
+    "overall-marksObtained": "2076.69 / 2100",
+    "overall-gpa": "4.0",
+    "overall-letterGrade": "A+"
+  },
+  "subject_reAppear": "",
+  "marks_remarks": "Promoted by Hamad Khadim to the Next Semester subject to the condition of attaining a minimum CGPA of 2.00 by the end of the degree program for the award of the degree."
+},
+  {
+    "rollNumber": "8",
+    "name": "Aneeqa Fatima",
+    "persnonalInfo": {
+      "Roll No.": 108,
+      "Registration No.": "2023-DGMC-0135-UHS",
+      "Student Name": "Aneeqa Fatima",
+      "Father Name": "Asmat Ullah Paracha",
+      "College / Institute": "D.G. Khan Medical College, Dera Ghazi Khan",
+      "Grand Total / Overall %": 80.30,
+      "Result": "Promoted"
+    },
+    "table2head": {
+      "table2head-1": "Sr. No.",
+      "table2head-2": "Subjects",
+      "table2head-3": "Credit Hours",
+      "table2head-4": "Marks Obtained",
+      "table2head-5": "GPA",
+      "table2head-6": "Letter Grade"
+    },
+    "subject1": {
+      "s1-1": "1",
+      "s1-2": "GEE: Entrepreneurship",
+      "s1-3": "2.0",
+      "s1-4": "82.0",
+      "s1-5": "3.3",
+      "s1-6": "B+"
+    },
+    "subject2": {
+      "s2-1": "2",
+      "s2-2": "GECCM: Civics and Community Engagement",
+      "s2-3": "2.0",
+      "s2-4": "80.0",
+      "s2-5": "3.0",
+      "s2-6": "B+"
+    },
+    "subject3": {
+      "s3-1": "3",
+      "s3-2": "GEICT: Applications of Information and Communication Technologies",
+      "s3-3": "3.0",
+      "s3-4": "85.0",
+      "s3-5": "3.5",
+      "s3-6": "A-"
+    },
+    "subject4": {
+      "s4-1": "4",
+      "s4-2": "GPA: Gen Pathology",
+      "s4-3": "3.0",
+      "s4-4": "79.0",
+      "s4-5": "2.7",
+      "s4-6": "B"
+    },
+    "subject5": {
+      "s5-1": "5",
+      "s5-2": "HP-I: Histopathology -I",
+      "s5-3": "4.0",
+      "s5-4": "86.0",
+      "s5-5": "3.5",
+      "s5-6": "A-"
+    },
+    "subject6": {
+      "s6-1": "6",
+      "s6-2": "HM-I: Hematology-I",
+      "s6-3": "4.0",
+      "s6-4": "88.0",
+      "s6-5": "3.7",
+      "s6-6": "A-"
+    },
+    "subject7": {
+      "s7-1": "7",
+      "s7-2": "EPC-1: English Proficiency 1",
+      "s7-3": "2.0",
+      "s7-4": "83.0",
+      "s7-5": "3.3",
+      "s7-6": "B+"
+    },
+    "subject8": {
+      "s8-1": "8",
+      "s8-2": "PERL-III: PERL-III",
+      "s8-3": "1.0",
+      "s8-4": "81.0",
+      "s8-5": "3.0",
+      "s8-6": "B+"
+    },
+    "marks_over": {
+      "overall-creditHour": "20.0",
+      "overall-marksObtained": "",
+      "overall-gpa": "",
+      "overall-letterGrade": "B+"
+    },
+    "subject_reAppear": "",
+    "marks_remarks": "Promoted by Hamad Khadim to the Next Semester subject to the condition of attaining a minimum CGPA of 2.00 by the end of the degree program for the award of the degree."
+  },
+
+
+{
+    "rollNumber": "9",
+    "name": "Maryam Imran Jatoi",
+    "persnonalInfo": {
+      "Roll No.": 109,
+      "Registration No.": "2023-DGMC-0131-UHS",
+      "Student Name": "Maryam Imran Jatoi",
+      "Father Name": "Imran Faizi Jatoi",
+      "College / Institute": "D.G. Khan Medical College, Dera Ghazi Khan",
+      "Grand Total / Overall %": 86.70,
+      "Result": "Promoted"
+    },
+    "table2head": {
+      "table2head-1": "Sr. No.",
+      "table2head-2": "Subjects",
+      "table2head-3": "Credit Hours",
+      "table2head-4": "Marks Obtained",
+      "table2head-5": "GPA",
+      "table2head-6": "Letter Grade"
+    },
+    "subject1": {
+      "s1-1": "1",
+      "s1-2": "GEE: Entrepreneurship",
+      "s1-3": "2.0",
+      "s1-4": "88.0",
+      "s1-5": "3.7",
+      "s1-6": "A-"
+    },
+    "subject2": {
+      "s2-1": "2",
+      "s2-2": "GECCM: Civics and Community Engagement",
+      "s2-3": "2.0",
+      "s2-4": "91.0",
+      "s2-5": "4.0",
+      "s2-6": "A"
+    },
+    "subject3": {
+      "s3-1": "3",
+      "s3-2": "GEICT: Applications of Information and Communication Technologies",
+      "s3-3": "3.0",
+      "s3-4": "93.0",
+      "s3-5": "4.0",
+      "s3-6": "A"
+    },
+    "subject4": {
+      "s4-1": "4",
+      "s4-2": "GPA: Gen Pathology",
+      "s4-3": "3.0",
+      "s4-4": "84.0",
+      "s4-5": "3.3",
+      "s4-6": "B+"
+    },
+    "subject5": {
+      "s5-1": "5",
+      "s5-2": "HP-I: Histopathology -I",
+      "s5-3": "4.0",
+      "s5-4": "90.0",
+      "s5-5": "4.0",
+      "s5-6": "A"
+    },
+    "subject6": {
+      "s6-1": "6",
+      "s6-2": "HM-I: Hematology-I",
+      "s6-3": "4.0",
+      "s6-4": "92.0",
+      "s6-5": "4.0",
+      "s6-6": "A"
+    },
+    "subject7": {
+      "s7-1": "7",
+      "s7-2": "EPC-1: English Proficiency 1",
+      "s7-3": "2.0",
+      "s7-4": "89.0",
+      "s7-5": "3.7",
+      "s7-6": "A-"
+    },
+    "subject8": {
+      "s8-1": "8",
+      "s8-2": "PERL-III: PERL-III",
+      "s8-3": "1.0",
+      "s8-4": "87.0",
+      "s8-5": "3.7",
+      "s8-6": "A-"
+    },
+    "marks_over": {
+      "overall-creditHour": "20.0",
+      "overall-marksObtained": "",
+      "overall-gpa": "",
+      "overall-letterGrade": "A"
+    },
+    "subject_reAppear": "",
+    "marks_remarks": "Promoted by Hamad Khadim to the Next Semester subject to the condition of attaining a minimum CGPA of 2.00 by the end of the degree program for the award of the degree."
+  },
+
+  {
+    "rollNumber": "10",
+    "name": "Wajiha Malik",
+    "persnonalInfo": {
+      "Roll No.": 110,
+      "Registration No.": "2023-DGMC-0130-UHS",
+      "Student Name": "Wajiha Malik",
+      "Father Name": "Aamir Riaz",
+      "College / Institute": "D.G. Khan Medical College, Dera Ghazi Khan",
+      "Grand Total / Overall %": 81.90,
+      "Result": "Promoted"
+    },
+    "table2head": {
+      "table2head-1": "Sr. No.",
+      "table2head-2": "Subjects",
+      "table2head-3": "Credit Hours",
+      "table2head-4": "Marks Obtained",
+      "table2head-5": "GPA",
+      "table2head-6": "Letter Grade"
+    },
+    "subject1": {
+      "s1-1": "1",
+      "s1-2": "GEE: Entrepreneurship",
+      "s1-3": "2.0",
+      "s1-4": "83.0",
+      "s1-5": "3.3",
+      "s1-6": "B+"
+    },
+    "subject2": {
+      "s2-1": "2",
+      "s2-2": "GECCM: Civics and Community Engagement",
+      "s2-3": "2.0",
+      "s2-4": "85.0",
+      "s2-5": "3.5",
+      "s2-6": "A-"
+    },
+    "subject3": {
+      "s3-1": "3",
+      "s3-2": "GEICT: Applications of Information and Communication Technologies",
+      "s3-3": "3.0",
+      "s3-4": "87.0",
+      "s3-5": "3.7",
+      "s3-6": "A-"
+    },
+    "subject4": {
+      "s4-1": "4",
+      "s4-2": "GPA: Gen Pathology",
+      "s4-3": "3.0",
+      "s4-4": "81.0",
+      "s4-5": "3.0",
+      "s4-6": "B+"
+    },
+    "subject5": {
+      "s5-1": "5",
+      "s5-2": "HP-I: Histopathology -I",
+      "s5-3": "4.0",
+      "s5-4": "89.0",
+      "s5-5": "3.7",
+      "s5-6": "A-"
+    },
+    "subject6": {
+      "s6-1": "6",
+      "s6-2": "HM-I: Hematology-I",
+      "s6-3": "4.0",
+      "s6-4": "91.0",
+      "s6-5": "4.0",
+      "s6-6": "A"
+    },
+    "subject7": {
+      "s7-1": "7",
+      "s7-2": "EPC-1: English Proficiency 1",
+      "s7-3": "2.0",
+      "s7-4": "84.0",
+      "s7-5": "3.3",
+      "s7-6": "B+"
+    },
+    "subject8": {
+      "s8-1": "8",
+      "s8-2": "PERL-III: PERL-III",
+      "s8-3": "1.0",
+      "s8-4": "86.0",
+      "s8-5": "3.5",
+      "s8-6": "A-"
+    },
+    "marks_over": {
+      "overall-creditHour": "20.0",
+      "overall-marksObtained": "",
+      "overall-gpa": "",
+      "overall-letterGrade": "A-"
+    },
+    "subject_reAppear": "",
+    "marks_remarks": "Promoted by Hamad Khadim to the Next Semester subject to the condition of attaining a minimum CGPA of 2.00 by the end of the degree program for the award of the degree."
+  },
+
+   {
+    "rollNumber": "11",
+    "name": "Tuba Sima Riaz",
+    "persnonalInfo": {
+      "Roll No.": 111,
+      "Registration No.": "2023-DGMC-0119-UHS",
+      "Student Name": "Tuba Sima Riaz",
+      "Father Name": "Riaz Ahmad",
+      "College / Institute": "D.G. Khan Medical College, Dera Ghazi Khan",
+      "Grand Total / Overall %": 83.20,
+      "Result": "Promoted"
+    },
+    "table2head": {
+      "table2head-1": "Sr. No.",
+      "table2head-2": "Subjects",
+      "table2head-3": "Credit Hours",
+      "table2head-4": "Marks Obtained",
+      "table2head-5": "GPA",
+      "table2head-6": "Letter Grade"
+    },
+    "subject1": {
+      "s1-1": "1",
+      "s1-2": "GEE: Entrepreneurship",
+      "s1-3": "2.0",
+      "s1-4": "85.0",
+      "s1-5": "3.5",
+      "s1-6": "A-"
+    },
+    "subject2": {
+      "s2-1": "2",
+      "s2-2": "GECCM: Civics and Community Engagement",
+      "s2-3": "2.0",
+      "s2-4": "87.0",
+      "s2-5": "3.7",
+      "s2-6": "A-"
+    },
+    "subject3": {
+      "s3-1": "3",
+      "s3-2": "GEICT: Applications of Information and Communication Technologies",
+      "s3-3": "3.0",
+      "s3-4": "90.0",
+      "s3-5": "4.0",
+      "s3-6": "A"
+    },
+    "subject4": {
+      "s4-1": "4",
+      "s4-2": "GPA: Gen Pathology",
+      "s4-3": "3.0",
+      "s4-4": "82.0",
+      "s4-5": "3.3",
+      "s4-6": "B+"
+    },
+    "subject5": {
+      "s5-1": "5",
+      "s5-2": "HP-I: Histopathology -I",
+      "s5-3": "4.0",
+      "s5-4": "88.0",
+      "s5-5": "3.7",
+      "s5-6": "A-"
+    },
+    "subject6": {
+      "s6-1": "6",
+      "s6-2": "HM-I: Hematology-I",
+      "s6-3": "4.0",
+      "s6-4": "92.0",
+      "s6-5": "4.0",
+      "s6-6": "A"
+    },
+    "subject7": {
+      "s7-1": "7",
+      "s7-2": "EPC-1: English Proficiency 1",
+      "s7-3": "2.0",
+      "s7-4": "86.0",
+      "s7-5": "3.5",
+      "s7-6": "A-"
+    },
+    "subject8": {
+      "s8-1": "8",
+      "s8-2": "PERL-III: PERL-III",
+      "s8-3": "1.0",
+      "s8-4": "84.0",
+      "s8-5": "3.3",
+      "s8-6": "B+"
+    },
+    "marks_over": {
+      "overall-creditHour": "20.0",
+      "overall-marksObtained": "",
+      "overall-gpa": "",
+      "overall-letterGrade": "A-"
+    },
+    "subject_reAppear": "",
+    "marks_remarks": "Promoted by Hamad Khadim to the Next Semester subject to the condition of attaining a minimum CGPA of 2.00 by the end of the degree program for the award of the degree."
+  },
+
+
+  {
+    "rollNumber": "12",
+    "name": "Ali Naqi",
+    "persnonalInfo": {
+      "Roll No.": 112,
+      "Registration No.": "2023-DGMC-0136-UHS",
+      "Student Name": "Ali Naqi",
+      "Father Name": "Sadiq Hussain",
+      "College / Institute": "D.G. Khan Medical College, Dera Ghazi Khan",
+      "Grand Total / Overall %": 85.80,
+      "Result": "Promoted"
+    },
+    "table2head": {
+      "table2head-1": "Sr. No.",
+      "table2head-2": "Subjects",
+      "table2head-3": "Credit Hours",
+      "table2head-4": "Marks Obtained",
+      "table2head-5": "GPA",
+      "table2head-6": "Letter Grade"
+    },
+    "subject1": {
+      "s1-1": "1",
+      "s1-2": "GEE: Entrepreneurship",
+      "s1-3": "2.0",
+      "s1-4": "87.0",
+      "s1-5": "3.7",
+      "s1-6": "A-"
+    },
+    "subject2": {
+      "s2-1": "2",
+      "s2-2": "GECCM: Civics and Community Engagement",
+      "s2-3": "2.0",
+      "s2-4": "90.0",
+      "s2-5": "4.0",
+      "s2-6": "A"
+    },
+    "subject3": {
+      "s3-1": "3",
+      "s3-2": "GEICT: Applications of Information and Communication Technologies",
+      "s3-3": "3.0",
+      "s3-4": "92.0",
+      "s3-5": "4.0",
+      "s3-6": "A"
+    },
+    "subject4": {
+      "s4-1": "4",
+      "s4-2": "GPA: Gen Pathology",
+      "s4-3": "3.0",
+      "s4-4": "84.0",
+      "s4-5": "3.3",
+      "s4-6": "B+"
+    },
+    "subject5": {
+      "s5-1": "5",
+      "s5-2": "HP-I: Histopathology -I",
+      "s5-3": "4.0",
+      "s5-4": "91.0",
+      "s5-5": "4.0",
+      "s5-6": "A"
+    },
+    "subject6": {
+      "s6-1": "6",
+      "s6-2": "HM-I: Hematology-I",
+      "s6-3": "4.0",
+      "s6-4": "93.0",
+      "s6-5": "4.0",
+      "s6-6": "A"
+    },
+    "subject7": {
+      "s7-1": "7",
+      "s7-2": "EPC-1: English Proficiency 1",
+      "s7-3": "2.0",
+      "s7-4": "89.0",
+      "s7-5": "3.7",
+      "s7-6": "A-"
+    },
+    "subject8": {
+      "s8-1": "8",
+      "s8-2": "PERL-III: PERL-III",
+      "s8-3": "1.0",
+      "s8-4": "88.0",
+      "s8-5": "3.7",
+      "s8-6": "A-"
+    },
+    "marks_over": {
+      "overall-creditHour": "20.0",
+      "overall-marksObtained": "",
+      "overall-gpa": "",
+      "overall-letterGrade": "A"
+    },
+    "subject_reAppear": "",
+    "marks_remarks": "Promoted by Hamad Khadim to the Next Semester subject to the condition of attaining a minimum CGPA of 2.00 by the end of the degree program for the award of the degree."
+  },
+
+
+  {
+    "rollNumber": "13",
+    "name": "Khuzaima Shahid",
+    "persnonalInfo": {
+      "Roll No.": 113,
+      "Registration No.": "2023-DGMC-0125-UHS",
+      "Student Name": "Khuzaima Shahid",
+      "Father Name": "Shahid Baksh",
+      "College / Institute": "D.G. Khan Medical College, Dera Ghazi Khan",
+      "Grand Total / Overall %": 82.40,
+      "Result": "Promoted"
+    },
+    "table2head": {
+      "table2head-1": "Sr. No.",
+      "table2head-2": "Subjects",
+      "table2head-3": "Credit Hours",
+      "table2head-4": "Marks Obtained",
+      "table2head-5": "GPA",
+      "table2head-6": "Letter Grade"
+    },
+    "subject1": {
+      "s1-1": "1",
+      "s1-2": "GEE: Entrepreneurship",
+      "s1-3": "2.0",
+      "s1-4": "84.0",
+      "s1-5": "3.3",
+      "s1-6": "B+"
+    },
+    "subject2": {
+      "s2-1": "2",
+      "s2-2": "GECCM: Civics and Community Engagement",
+      "s2-3": "2.0",
+      "s2-4": "86.0",
+      "s2-5": "3.5",
+      "s2-6": "A-"
+    },
+    "subject3": {
+      "s3-1": "3",
+      "s3-2": "GEICT: Applications of Information and Communication Technologies",
+      "s3-3": "3.0",
+      "s3-4": "88.0",
+      "s3-5": "3.7",
+      "s3-6": "A-"
+    },
+    "subject4": {
+      "s4-1": "4",
+      "s4-2": "GPA: Gen Pathology",
+      "s4-3": "3.0",
+      "s4-4": "81.0",
+      "s4-5": "3.0",
+      "s4-6": "B+"
+    },
+    "subject5": {
+      "s5-1": "5",
+      "s5-2": "HP-I: Histopathology -I",
+      "s5-3": "4.0",
+      "s5-4": "87.0",
+      "s5-5": "3.7",
+      "s5-6": "A-"
+    },
+    "subject6": {
+      "s6-1": "6",
+      "s6-2": "HM-I: Hematology-I",
+      "s6-3": "4.0",
+      "s6-4": "90.0",
+      "s6-5": "4.0",
+      "s6-6": "A"
+    },
+    "subject7": {
+      "s7-1": "7",
+      "s7-2": "EPC-1: English Proficiency 1",
+      "s7-3": "2.0",
+      "s7-4": "85.0",
+      "s7-5": "3.5",
+      "s7-6": "A-"
+    },
+    "subject8": {
+      "s8-1": "8",
+      "s8-2": "PERL-III: PERL-III",
+      "s8-3": "1.0",
+      "s8-4": "83.0",
+      "s8-5": "3.3",
+      "s8-6": "B+"
+    },
+    "marks_over": {
+      "overall-creditHour": "20.0",
+      "overall-marksObtained": "",
+      "overall-gpa": "",
+      "overall-letterGrade": "A-"
+    },
+    "subject_reAppear": "",
+    "marks_remarks": "Promoted by Hamad Khadim to the Next Semester subject to the condition of attaining a minimum CGPA of 2.00 by the end of the degree program for the award of the degree."
+  }
+
+
+
+  
+]

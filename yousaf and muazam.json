@@ -1,0 +1,199 @@
+[
+
+{
+    "rollNumber": "14",
+    "name": "waqas iqbal",
+    "persnonalInfo": {
+      "Roll No.": 114,
+      "Registration No.": "2023-DGMC-0137-UHS",
+      "Student Name": "Waqas Iqbal",
+      "Father Name": "Iqbal Hussain",
+      "College / Institute": "D.G. Khan Medical College, Dera Ghazi Khan",
+      "Grand Total / Overall %": 79.60,
+      "Result": "Promoted"
+    },
+    "table2head": {
+      "table2head-1": "Sr. No.",
+      "table2head-2": "Subjects",
+      "table2head-3": "Credit Hours",
+      "table2head-4": "Marks Obtained",
+      "table2head-5": "GPA",
+      "table2head-6": "Letter Grade"
+    },
+    "subject1": {
+      "s1-1": "1",
+      "s1-2": "GEE: Entrepreneurship",
+      "s1-3": "2.0",
+      "s1-4": "80.0",
+      "s1-5": "3.0",
+      "s1-6": "B+"
+    },
+    "subject2": {
+      "s2-1": "2",
+      "s2-2": "GECCM: Civics and Community Engagement",
+      "s2-3": "2.0",
+      "s2-4": "82.0",
+      "s2-5": "3.3",
+      "s2-6": "B+"
+    },
+    "subject3": {
+      "s3-1": "3",
+      "s3-2": "GEICT: Applications of Information and Communication Technologies",
+      "s3-3": "3.0",
+      "s3-4": "85.0",
+      "s3-5": "3.5",
+      "s3-6": "A-"
+    },
+    "subject4": {
+      "s4-1": "4",
+      "s4-2": "GPA: Gen Pathology",
+      "s4-3": "3.0",
+      "s4-4": "78.0",
+      "s4-5": "2.7",
+      "s4-6": "B"
+    },
+    "subject5": {
+      "s5-1": "5",
+      "s5-2": "HP-I: Histopathology -I",
+      "s5-3": "4.0",
+      "s5-4": "84.0",
+      "s5-5": "3.3",
+      "s5-6": "B+"
+    },
+    "subject6": {
+      "s6-1": "6",
+      "s6-2": "HM-I: Hematology-I",
+      "s6-3": "4.0",
+      "s6-4": "86.0",
+      "s6-5": "3.5",
+      "s6-6": "A-"
+    },
+    "subject7": {
+      "s7-1": "7",
+      "s7-2": "EPC-1: English Proficiency 1",
+      "s7-3": "2.0",
+      "s7-4": "81.0",
+      "s7-5": "3.0",
+      "s7-6": "B+"
+    },
+    "subject8": {
+      "s8-1": "8",
+      "s8-2": "PERL-III: PERL-III",
+      "s8-3": "1.0",
+      "s8-4": "83.0",
+      "s8-5": "3.3",
+      "s8-6": "B+"
+    },
+    "marks_over": {
+      "overall-creditHour": "20.0",
+      "overall-marksObtained": "",
+      "overall-gpa": "",
+      "overall-letterGrade": "B+"
+    },
+    "subject_reAppear": "",
+    "marks_remarks": "Promoted to the Next Semester subject to the condition of attaining a minimum CGPA of 2.00 by the end of the degree program for the award of the degree."
+  },
+
+
+
+
+
+
+
+
+  
+
+  {
+    "rollNumber": "15",
+    "name": "rabia mushtaq",
+    "persnonalInfo": {
+      "Roll No.": 115,
+      "Registration No.": "2023-DGMC-0138-UHS",
+      "Student Name": "Rabia Mushtaq",
+      "Father Name": "Mushtaq Ahmed",
+      "College / Institute": "D.G. Khan Medical College, Dera Ghazi Khan",
+      "Grand Total / Overall %": 84.50,
+      "Result": "Promoted"
+    },
+    "table2head": {
+      "table2head-1": "Sr. No.",
+      "table2head-2": "Subjects",
+      "table2head-3": "Credit Hours",
+      "table2head-4": "Marks Obtained",
+      "table2head-5": "GPA",
+      "table2head-6": "Letter Grade"
+    },
+    "subject1": {
+      "s1-1": "1",
+      "s1-2": "GEE: Entrepreneurship",
+      "s1-3": "2.0",
+      "s1-4": "86.0",
+      "s1-5": "3.5",
+      "s1-6": "A-"
+    },
+    "subject2": {
+      "s2-1": "2",
+      "s2-2": "GECCM: Civics and Community Engagement",
+      "s2-3": "2.0",
+      "s2-4": "88.0",
+      "s2-5": "3.7",
+      "s2-6": "A-"
+    },
+    "subject3": {
+      "s3-1": "3",
+      "s3-2": "GEICT: Applications of Information and Communication Technologies",
+      "s3-3": "3.0",
+      "s3-4": "91.0",
+      "s3-5": "4.0",
+      "s3-6": "A"
+    },
+    "subject4": {
+      "s4-1": "4",
+      "s4-2": "GPA: Gen Pathology",
+      "s4-3": "3.0",
+      "s4-4": "83.0",
+      "s4-5": "3.3",
+      "s4-6": "B+"
+    },
+    "subject5": {
+      "s5-1": "5",
+      "s5-2": "HP-I: Histopathology -I",
+      "s5-3": "4.0",
+      "s5-4": "89.0",
+      "s5-5": "3.7",
+      "s5-6": "A-"
+    },
+    "subject6": {
+      "s6-1": "6",
+      "s6-2": "HM-I: Hematology-I",
+      "s6-3": "4.0",
+      "s6-4": "92.0",
+      "s6-5": "4.0",
+      "s6-6": "A"
+    },
+    "subject7": {
+      "s7-1": "7",
+      "s7-2": "EPC-1: English Proficiency 1",
+      "s7-3": "2.0",
+      "s7-4": "87.0",
+      "s7-5": "3.7",
+      "s7-6": "A-"
+    },
+    "subject8": {
+      "s8-1": "8",
+      "s8-2": "PERL-III: PERL-III",
+      "s8-3": "1.0",
+      "s8-4": "85.0",
+      "s8-5": "3.5",
+      "s8-6": "A-"
+    },
+    "marks_over": {
+      "overall-creditHour": "20.0",
+      "overall-marksObtained": "",
+      "overall-gpa": "",
+      "overall-letterGrade": "A-"
+    },
+    "subject_reAppear": "",
+    "marks_remarks": "Promoted to the Next Semester subject to the condition of attaining a minimum CGPA of 2.00 by the end of the degree program for the award of the degree."
+  } 
+]
